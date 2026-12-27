@@ -12,6 +12,7 @@
 | [0134-gas-station](https://github.com/finityfly/the-root-of-all-evil/tree/master/0134-gas-station) |
 | [0152-maximum-product-subarray](https://github.com/finityfly/the-root-of-all-evil/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/finityfly/the-root-of-all-evil/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0322-coin-change](https://github.com/finityfly/the-root-of-all-evil/tree/master/0322-coin-change) |
 | [0380-insert-delete-getrandom-o1](https://github.com/finityfly/the-root-of-all-evil/tree/master/0380-insert-delete-getrandom-o1) |
 | [0560-subarray-sum-equals-k](https://github.com/finityfly/the-root-of-all-evil/tree/master/0560-subarray-sum-equals-k) |
 | [0733-flood-fill](https://github.com/finityfly/the-root-of-all-evil/tree/master/0733-flood-fill) |
@@ -105,6 +106,7 @@
 | ------- |
 | [0091-decode-ways](https://github.com/finityfly/the-root-of-all-evil/tree/master/0091-decode-ways) |
 | [0152-maximum-product-subarray](https://github.com/finityfly/the-root-of-all-evil/tree/master/0152-maximum-product-subarray) |
+| [0322-coin-change](https://github.com/finityfly/the-root-of-all-evil/tree/master/0322-coin-change) |
 ## String
 |  |
 | ------- |
@@ -122,6 +124,7 @@
 | ------- |
 | [0127-word-ladder](https://github.com/finityfly/the-root-of-all-evil/tree/master/0127-word-ladder) |
 | [0301-remove-invalid-parentheses](https://github.com/finityfly/the-root-of-all-evil/tree/master/0301-remove-invalid-parentheses) |
+| [0322-coin-change](https://github.com/finityfly/the-root-of-all-evil/tree/master/0322-coin-change) |
 | [0733-flood-fill](https://github.com/finityfly/the-root-of-all-evil/tree/master/0733-flood-fill) |
 ## Bidirectional Search
 |  |
@@ -185,4 +188,12 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/finityfly/the-root-of-all-evil/tree/master/0056-merge-intervals) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/finityfly/the-root-of-all-evil/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/finityfly/the-root-of-all-evil/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
