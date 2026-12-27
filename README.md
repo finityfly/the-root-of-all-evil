@@ -62,6 +62,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/finityfly/the-root-of-all-evil/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0037-sudoku-solver](https://github.com/finityfly/the-root-of-all-evil/tree/master/0037-sudoku-solver) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/finityfly/the-root-of-all-evil/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0127-word-ladder](https://github.com/finityfly/the-root-of-all-evil/tree/master/0127-word-ladder) |
@@ -105,6 +106,7 @@
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/finityfly/the-root-of-all-evil/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0091-decode-ways](https://github.com/finityfly/the-root-of-all-evil/tree/master/0091-decode-ways) |
 | [0127-word-ladder](https://github.com/finityfly/the-root-of-all-evil/tree/master/0127-word-ladder) |
 | [0301-remove-invalid-parentheses](https://github.com/finityfly/the-root-of-all-evil/tree/master/0301-remove-invalid-parentheses) |
@@ -173,4 +175,8 @@
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/finityfly/the-root-of-all-evil/tree/master/0560-subarray-sum-equals-k) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/finityfly/the-root-of-all-evil/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
