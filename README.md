@@ -196,4 +196,8 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/finityfly/the-root-of-all-evil/tree/master/0322-coin-change) |
+## Database
+|  |
+| ------- |
+| [0570-managers-with-at-least-5-direct-reports](https://github.com/finityfly/the-root-of-all-evil/tree/master/0570-managers-with-at-least-5-direct-reports) |
 <!---LeetCode Topics End-->
