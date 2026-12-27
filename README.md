@@ -12,6 +12,7 @@
 | [0152-maximum-product-subarray](https://github.com/finityfly/the-root-of-all-evil/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/finityfly/the-root-of-all-evil/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0380-insert-delete-getrandom-o1](https://github.com/finityfly/the-root-of-all-evil/tree/master/0380-insert-delete-getrandom-o1) |
+| [0560-subarray-sum-equals-k](https://github.com/finityfly/the-root-of-all-evil/tree/master/0560-subarray-sum-equals-k) |
 | [0733-flood-fill](https://github.com/finityfly/the-root-of-all-evil/tree/master/0733-flood-fill) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/finityfly/the-root-of-all-evil/tree/master/1851-minimum-interval-to-include-each-query) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/finityfly/the-root-of-all-evil/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -68,6 +69,7 @@
 | [0355-design-twitter](https://github.com/finityfly/the-root-of-all-evil/tree/master/0355-design-twitter) |
 | [0380-insert-delete-getrandom-o1](https://github.com/finityfly/the-root-of-all-evil/tree/master/0380-insert-delete-getrandom-o1) |
 | [0409-longest-palindrome](https://github.com/finityfly/the-root-of-all-evil/tree/master/0409-longest-palindrome) |
+| [0560-subarray-sum-equals-k](https://github.com/finityfly/the-root-of-all-evil/tree/master/0560-subarray-sum-equals-k) |
 | [0981-time-based-key-value-store](https://github.com/finityfly/the-root-of-all-evil/tree/master/0981-time-based-key-value-store) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/finityfly/the-root-of-all-evil/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Union-Find
@@ -167,4 +169,8 @@
 |  |
 | ------- |
 | [0733-flood-fill](https://github.com/finityfly/the-root-of-all-evil/tree/master/0733-flood-fill) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/finityfly/the-root-of-all-evil/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
