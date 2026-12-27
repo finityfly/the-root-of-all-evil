@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/finityfly/the-root-of-all-evil/tree/master/0037-sudoku-solver) |
+| [0056-merge-intervals](https://github.com/finityfly/the-root-of-all-evil/tree/master/0056-merge-intervals) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/finityfly/the-root-of-all-evil/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/finityfly/the-root-of-all-evil/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/finityfly/the-root-of-all-evil/tree/master/0134-gas-station) |
@@ -30,6 +31,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/finityfly/the-root-of-all-evil/tree/master/0056-merge-intervals) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/finityfly/the-root-of-all-evil/tree/master/1851-minimum-interval-to-include-each-query) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/finityfly/the-root-of-all-evil/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Heap (Priority Queue)
@@ -179,4 +181,8 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/finityfly/the-root-of-all-evil/tree/master/0003-longest-substring-without-repeating-characters) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/finityfly/the-root-of-all-evil/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
